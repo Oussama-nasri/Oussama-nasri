@@ -1,16 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0d1117,0d2137,0a3d62,1a5276&height=200&section=header&text=Oussama%20Nasri&fontSize=48&fontColor=cdd6f4&animation=twinkling&fontAlignY=35&desc=Forward%20Deployed%20AI%20Engineer%20%C2%B7%20System%20Design%20%C2%B7%20RAG%20%C2%B7%20Agents&descSize=17&descAlignY=56&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0d1117,0d2137,0a3d62,1a5276&height=200&section=header&text=Oussama%20Nasri&fontSize=48&fontColor=cdd6f4&animation=twinkling&fontAlignY=35&desc=Forward%20Deployed%20Engineer%20%C2%B7%20Applied%20AI%20%C2%B7%20Agentic%20Systems%20%C2%B7%20LLM%20Infrastructure&descSize=16&descAlignY=56&descAlign=50" width="100%"/>
 
 <a href="https://github.com/Oussama-nasri">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=89B4FA&center=true&vCenter=true&width=760&lines=From+the+client's+office+to+production;Designing+systems+end+to+end%3A+Rust%2C+AWS%2C+GPUs;Agents+with+real+tools%2C+built+on+MCP;Retrieval+that+works+in+Arabic%2C+French+%26+English;Open+to+AI+Engineering+roles+in+Europe" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=89B4FA&center=true&vCenter=true&width=760&lines=Forward+Deployed+Engineer%3A+customer+to+production;AI+agents+with+MCP%2C+tool+use+%26+context+engineering;Agentic+RAG+that+checks+its+own+answers;Distributed+systems%3A+Rust%2C+serverless+AWS%2C+GPUs;Based+in+San+Francisco+%C2%B7+US+work+authorized" alt="Typing SVG" />
 </a>
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-oussamanasri-1e1e2e?style=for-the-badge&logo=linkedin&logoColor=89b4fa)](https://linkedin.com/in/oussamanasri)
 [![Email](https://img.shields.io/badge/Email-nasri__oussama%40icloud.com-1e1e2e?style=for-the-badge&logo=icloud&logoColor=f38ba8)](mailto:nasri_oussama@icloud.com)
-[![Open to work](https://img.shields.io/badge/Open%20to%20work-NL%20%C2%B7%20FR%20%C2%B7%20DE%20%C2%B7%20Remote-1e1e2e?style=for-the-badge&logo=rocket&logoColor=a6e3a1)](#-lets-talk)
+[![Location](https://img.shields.io/badge/Based%20in-San%20Francisco%2C%20CA-1e1e2e?style=for-the-badge&logo=googlemaps&logoColor=fab387)](#-lets-talk)
+[![Work authorization](https://img.shields.io/badge/US%20work%20authorized-No%20sponsorship%20needed-1e1e2e?style=for-the-badge&logo=checkmarx&logoColor=a6e3a1)](#-lets-talk)
+[![Open to work](https://img.shields.io/badge/Open%20to%20work-Bay%20Area%20%C2%B7%20US-1e1e2e?style=for-the-badge&logo=rocket&logoColor=a6e3a1)](#-lets-talk)
 
 </div>
 
@@ -18,12 +20,18 @@
 
 > [!NOTE]
 > **The 30-second version**
-> - 🛰️ **Forward Deployed AI Engineer at MosoftyAI** (Tunis): I go on site, learn how the client works, and ship the AI system that fits.
-> - 🏗️ **I design whole systems:** from a deterministic Rust engine to serverless AWS (Lambda, API Gateway WebSockets, DynamoDB, CloudFront, CDK) to GPU inference behind FastAPI.
-> - 🤖 **Agent builder:** custom MCP servers, a framework-free Python agent, and agentic verification loops in production RAG.
-> - 🌍 **Multilingual specialist:** retrieval and NLP that handle **Arabic (RTL)**, **French** and **English** natively.
+> - 🛰️ **Forward Deployed Engineer (FDE) at MosoftyAI:** customer-facing and on site. I run technical discovery, design the solution architecture and ship production GenAI systems for enterprise clients.
+> - 🏗️ **Distributed systems & cloud architecture:** a deterministic Rust engine, serverless AWS (Lambda, API Gateway WebSockets, DynamoDB, CloudFront, CDK) and GPU model serving behind FastAPI.
+> - 🤖 **Agentic AI:** AI agents built on the Model Context Protocol (MCP), tool use / function calling, context engineering, and agentic RAG that verifies its own answers.
+> - ⚡ **LLM inference & LLMOps:** vLLM, quantization (AWQ), OpenAI-compatible APIs, streaming, real-time voice AI.
+> - 🌍 **Multilingual NLP:** retrieval and LLM apps that handle **Arabic (RTL)**, **French** and **English** natively.
 > - 🎓 **NVIDIA DLI certified** in Transformer-based NLP and AI anomaly detection.
-> - ✈️ **Looking for:** AI Engineer · Forward Deployed Engineer · RAG / LLM Infrastructure roles in the **Netherlands, France or Germany**, remote-first or with relocation.
+> - 📍 **Based in San Francisco, CA** and **authorized to work in the US, no sponsorship needed.**
+> - 🎯 **Looking for:** Forward Deployed Engineer · Applied AI Engineer · AI / LLM Engineer · AI Solutions Architect roles in the **San Francisco Bay Area** (on-site or hybrid), or remote within the US.
+
+<p align="center">
+<sub><b>Core expertise:</b> Forward Deployed Engineering · Applied AI · Generative AI · Agentic AI · AI Agents · Model Context Protocol (MCP) · Tool Calling · Context Engineering · Retrieval-Augmented Generation (RAG) · Agentic RAG · Hybrid Search · Vector Databases · Knowledge Graphs · LLM Inference · Model Serving · vLLM · LLMOps · Real-time Voice AI · Distributed Systems · Serverless · AWS · Rust · Python · TypeScript · WebAssembly · Multilingual NLP · Arabic NLP</sub>
+</p>
 
 <!--
   TIP: Numbers are what make recruiters stop scrolling. Wherever you can, add one real metric per client project, e.g.
@@ -32,9 +40,9 @@
 
 ---
 
-## 🛰️ Forward Deployed Engineering
+## 🛰️ Forward Deployed Engineering (FDE)
 
-I'm most useful in the room with the people who will use the system. I've spent a lot of my time at MosoftyAI on client sites, turning a business problem into an architecture, building on the client's own documents, and staying until it runs in production.
+I'm most useful in the room with the people who will use the system. As a Forward Deployed Engineer at MosoftyAI I've spent much of my time on client sites: running technical discovery with stakeholders, turning a business problem into a solution architecture, building on the client's own data, and staying until the AI system runs in production.
 
 ```mermaid
 flowchart LR
@@ -47,10 +55,10 @@ flowchart LR
 
 ### 🧭 What clients get from me
 
-- **Translation both ways:** I turn a client's workflow into system requirements, and explain the trade-offs back in plain language.
-- **Built on their data:** real documents in Arabic, French and English, with all the mess that comes with them.
-- **One owner, end to end:** ingestion, retrieval, model serving, API, deployment and handover.
-- **Production, not a demo:** Dockerized services, GPU serving, async pipelines, monitoring.
+- **Translation both ways:** I turn a client's workflow into technical requirements, and explain the trade-offs back to non-technical stakeholders in plain language.
+- **Built on their data:** real enterprise documents in Arabic, French and English, with all the mess that comes with them.
+- **One owner, end to end:** data ingestion, retrieval, LLM serving, APIs, deployment and handover. Full-stack AI, from 0 to 1.
+- **Production, not a demo:** containerized services, GPU inference, async pipelines, observability.
 
 <!-- Add client engagements here when you have public ones: client type, problem, what you built, result. -->
 
@@ -58,11 +66,11 @@ flowchart LR
 
 ---
 
-## 🏗️ System Design Showcase
+## 🏗️ System Design & Cloud Architecture
 
-### 🃏 [La Grande](https://github.com/Oussama-nasri/LaGrande) · A full-stack game platform: Rust engine, AI opponents, serverless AWS
+### 🃏 [La Grande](https://github.com/Oussama-nasri/LaGrande) · Real-time multiplayer platform: Rust, WebAssembly, serverless AWS, on-device AI
 
-> A four-player card game I designed and built from scratch: a Rust rules engine compiled to WebAssembly, neural-network opponents trained on self-play, online rooms on serverless AWS, and six languages including right-to-left Arabic.
+> A four-player card game I designed and built from scratch: a Rust rules engine compiled to WebAssembly, neural-network opponents distilled from tree search, real-time multiplayer on serverless AWS, and six languages including right-to-left Arabic.
 
 <p align="center">
   <a href="https://github.com/Oussama-nasri/LaGrande"><img src="https://raw.githubusercontent.com/Oussama-nasri/LaGrande/master/docs/media/la-grande.jpg" alt="La Grande in play" width="85%"/></a>
@@ -91,7 +99,7 @@ flowchart TB
     py -->|"656k weights, .lgw"| core
 ```
 
-**2. Serverless production on AWS**, all defined as code with CDK and deployed from GitHub Actions.
+**2. Event-driven, serverless architecture on AWS**, all infrastructure as code (AWS CDK), with CI/CD from GitHub Actions.
 
 ```mermaid
 flowchart LR
@@ -122,15 +130,15 @@ flowchart LR
 
 </details>
 
-**3. AI that learned from search.** An Information-Set Monte Carlo Tree Search bot played 10,000 matches against itself. A PyTorch network learned to copy its moves. Against three rule-based bots the network wins **55%** of matches (25% is even), matching its teacher while moving **10× faster** (1.4 ms per move), fast enough to run offline in the browser.
+**3. Policy distillation from tree search.** An Information-Set Monte Carlo Tree Search (ISMCTS) bot generated 6.2M decisions through self-play, and a PyTorch policy/value network learned to imitate it. Against three rule-based bots the network wins **55%** of matches (25% is even), matching its teacher with **10× lower latency** (1.4 ms per move). That's fast enough for **on-device inference** in the browser through WebAssembly. Every model generation is gated by a parallel evaluation harness that reports 95% confidence intervals.
 
 `Rust` `WebAssembly` `TypeScript` `React` `PixiJS` `PyTorch` `AWS Lambda` `API Gateway` `DynamoDB` `CloudFront` `S3` `AWS CDK` `GitHub Actions`
 
 ---
 
-### 🩺 [ClinicalTruth](https://github.com/Oussama-nasri/ClinicalTruth) · Multilingual medical claim verification
+### 🩺 [ClinicalTruth](https://github.com/Oussama-nasri/ClinicalTruth) · Agentic RAG for multilingual medical fact-checking
 
-> Checks clinical claims against Arabic, French and English medical guidelines and returns an evidence-backed verdict with citations.
+> Checks clinical claims against Arabic, French and English medical guidelines and returns a grounded, evidence-backed verdict with citations.
 
 ```mermaid
 flowchart LR
@@ -149,17 +157,17 @@ flowchart LR
     DB --> R
 ```
 
-- **Hybrid retrieval:** dense search (Qdrant + BGE-M3) fused with BM25 sparse retrieval, so both semantic and exact-term matches are found.
-- **Contradiction detection:** an NLI stage classifies each retrieved passage as supporting or contradicting the claim.
-- **Agentic loop:** the agent queries, retrieves, verifies and synthesizes until it can cite its verdict.
+- **Hybrid search:** dense vector search (Qdrant + BGE-M3 multilingual embeddings) fused with BM25 sparse retrieval, so both semantic and exact-term matches are found.
+- **Grounding check:** an NLI stage classifies each retrieved passage as supporting or contradicting the claim, so verdicts rest on evidence rather than on what the model guesses.
+- **Self-verifying agent loop:** the agent queries, retrieves, verifies and synthesizes until it can cite its verdict.
 
 `Python` `FastAPI` `Qdrant` `Elasticsearch` `BGE-M3` `HuggingFace Transformers` `Docker`
 
 ---
 
-### 🎙️ [Voxtral Deployment](https://github.com/Oussama-nasri/voxtral-deployement) · Real-time speech-to-text on GPU
+### 🎙️ [Voxtral Deployment](https://github.com/Oussama-nasri/voxtral-deployement) · Real-time voice AI: streaming speech recognition on GPU
 
-> Production-ready deployment of Mistral's **Voxtral Mini 4B Realtime** behind a WebSocket transcription API.
+> Production-ready model serving for Mistral's **Voxtral Mini 4B Realtime** behind a low-latency WebSocket transcription API.
 
 ```mermaid
 flowchart LR
@@ -177,9 +185,9 @@ flowchart LR
 
 ---
 
-## 🤖 Agents & MCP
+## 🤖 Agentic AI · AI Agents · Model Context Protocol (MCP)
 
-I build agents from the protocol up, so I know what the frameworks do for you and when to go without them.
+I build AI agents from the protocol up: the agent loop, tool use, context engineering and MCP servers. So I know what frameworks like LangChain and LangGraph do for you, and when to go without them.
 
 ```mermaid
 flowchart LR
@@ -230,7 +238,7 @@ An investment research agent that picks retrieval, analysis or summarization too
 </tr>
 </table>
 
-**Agent patterns I've shipped:** tool-calling agents · MCP servers · verification loops over retrieved evidence (ClinicalTruth) · corrective RAG · graceful degradation through dependency injection.
+**Agent patterns I've shipped:** tool calling / function calling · MCP servers · context engineering · multi-step planning · agentic RAG with self-verification (ClinicalTruth) · corrective RAG · graceful degradation through dependency injection.
 
 ---
 
@@ -294,6 +302,8 @@ Socio-economic data aggregation and financial report monitoring with an Elastics
 | **Write once, run everywhere** | One Rust core compiled to native and WebAssembly; one model file for server, simulator and browser |
 | **Infrastructure as code & CI/CD** | AWS CDK stacks per stage, GitHub Actions with OIDC, CloudWatch alarms and AWS Budgets |
 | **Model training to deployment** | Self-play data → PyTorch → custom weight format → inference in Rust |
+| **On-device / edge inference** | La Grande's network runs in the browser through WebAssembly, 1.4 ms per move, fully offline |
+| **Evaluation-driven development** | Parallel evaluation harness with seat rotation and 95% confidence intervals gating each model release |
 
 ---
 
@@ -368,9 +378,9 @@ Socio-economic data aggregation and financial report monitoring with an Elastics
 
 ## 🤝 Let's Talk
 
-I'm actively looking for **AI Engineer**, **Forward Deployed Engineer**, **RAG Systems** and **LLM Infrastructure** roles in **🇳🇱 the Netherlands, 🇫🇷 France and 🇩🇪 Germany**, remote-first or with employer-sponsored relocation.
+I'm actively looking for **Forward Deployed Engineer**, **Applied AI Engineer**, **AI / LLM Engineer** and **AI Solutions Architect** roles in the **San Francisco Bay Area** or remote within **🇺🇸 the US**. I'm based in San Francisco and authorized to work in the US, no sponsorship needed.
 
-If your team puts AI in front of real clients, especially across languages, I'd like to hear about it.
+If your team puts AI agents and LLM products in front of real customers, I'd like to hear about it.
 
 [![Email me](https://img.shields.io/badge/Email%20me-nasri__oussama%40icloud.com-1e1e2e?style=for-the-badge&logo=icloud&logoColor=f38ba8)](mailto:nasri_oussama@icloud.com)
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-1e1e2e?style=for-the-badge&logo=linkedin&logoColor=89b4fa)](https://linkedin.com/in/oussamanasri)
